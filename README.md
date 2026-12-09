@@ -20,6 +20,23 @@ The project is divided into four main components:
 | Admin Frontend | Administrative interface for managing the platform. |
 | Database | Stores and manages application data. |
 
+
+## System Architecture
+
+The system follows a centralized backend architecture where both the mobile application and the admin dashboard communicate with the same Backend API.
+
+```mermaid
+flowchart TD
+    A[App Frontend - React Native]
+    B[Admin Frontend]
+    C[Backend API - ASP.NET Core]
+    D[Database - SQL Server]
+
+    A <--> C
+    B <--> C
+    C <--> |ADO.NET| D
+```
+
 ## Technologies Used
 
 - C#
